@@ -1,0 +1,288 @@
+.tabela-kolona-buttonat{
+    text-align: center;
+}
+
+//Gjendjet ne datatables
+.krijuar-gjendje{
+    background:#64686f;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.neagjensi-gjendje{
+    background:#6777ef;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.nekorrier-gjendje{
+    background:#3abaf4;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.dorezuar-gjendje{
+    background:#54ca68;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.problematike-gjendje{
+    background:#ffa426;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.ekthyer-gjendje{
+    background:#fc544b;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+.likudiduar-gjendje{
+    background:#191d21;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+
+.nderrim-gjendje{
+    background:#353c48;
+    padding: 2px 15px 2px 15px;
+    border-radius: 5px;
+    color:white;
+}
+
+//Butonat
+.butoni-per-printime{
+    display: none; 
+    border-top: 1px solid #ffa300; 
+    padding-top: 15px;
+}
+#rezuktatetkliente{
+    z-index: 999999999;
+    background: white;
+    box-shadow: 0px 5px 15px 0px #9f9e9e;
+    border-radius: 0 0 10px 10px; 
+    position: absolute !important; 
+    display: none;
+}
+
+.dropdown-menu a{
+    font-weight: 500 !important;
+}
+
+  
+/* Datatables */
+.table td, .table th {
+    padding: .5rem;;
+    font-weight: 500;
+}
+div.dataTables_wrapper div.dataTables_length select {
+    width: 55px !important;
+    display: inline-block;
+}
+.custom-file, .custom-file-label, .custom-select, .custom-file-label:after, .form-control[type=color], select.form-control:not([size]):not([multiple]) {
+    height: calc(2.25rem + 6px);
+    padding: 0px 5px;
+}
+.roundet-colona-pare{
+    border-radius: 10px 0 0 0;
+}
+.roundet-colona-fundit{
+    border-radius: 0 10px 0 0;
+}
+
+body:not(.sidebar-mini) .sidebar-style-2 .sidebar-menu > li.active > a {
+    color: #2e77bd;
+}
+.card{
+    box-shadow: 0px 0px 20px 0px #ecebeb4f;
+}
+
+.dt-buttons{
+    margin-bottom: -52px;
+}
+
+.buttons-select-none{
+    margin-right: 10px;
+    border-radius: 0 5px 5px 0 !important;
+}
+
+.tabela-kolona-cmimesh{
+    text-align: right;
+} 
+
+.ikona-njoftimit{
+    color: #ea5455;
+    font-size: 20px;
+}
+.koka-pa-card{
+    font-size: 17px;
+    line-height: 28px;
+    padding-right: 10px;
+    margin-bottom: 0;
+    color:#212529;
+}
+
+.gjendja-gjurmim{
+    background:#f79c20;
+    color:white;
+    padding: 3px;
+    border-radius: 5px;
+    float: right;
+    font-size: 12px;
+}
+.korrier-dash-card{
+    background:#2e77bd;
+    color:white;
+}
+
+@media print { 
+    .table th { 
+        background-color: black !important; 
+    } 
+}
+
+//Profili
+.avatar-upload {
+    position: relative;
+    max-width: 205px;
+    margin: 50px auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    .avatar-edit {
+        position: absolute;
+        right: 12px;
+        z-index: 1;
+        top: 10px;
+        input {
+            display: none;
+            + label {
+                display: inline-block;
+                width: 34px;
+                height: 34px;
+                margin-bottom: 0;
+                border-radius: 100%;
+                background: #FFFFFF;
+                border: 1px solid transparent;
+                box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.12);
+                cursor: pointer;
+                font-weight: normal;
+                transition: all .2s ease-in-out;
+                &:hover {
+                    background: #f1f1f1;
+                    border-color: #d6d6d6;
+                }
+            }
+        }
+    }
+    .avatar-preview {
+        width: 192px;
+        height: 192px;
+        position: relative;
+        border-radius: 100%;
+        border: 6px solid #F8F8F8;
+        box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.1);
+        > div {
+            width: 100%;
+            height: 100%;
+            border-radius: 100%;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+    }
+}
+
+//Eventet
+$jeshile: #2ecc71;
+$everdhe: #f1c40f;
+$ekuqe: #e74c3c;
+$ezeze: #000000;
+
+.radiobutonamengjyra {
+    div {
+        display: inline-block;
+    }
+    input[type="radio"] {
+        display: none;
+        + label {
+            color: #333;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            span {
+                display: inline-block;
+                width: 40px;
+                height: 40px;
+                margin: -1px 4px 0 0;
+                vertical-align: middle;
+                cursor: pointer;
+                border-radius: 50%;
+                box-shadow: 4px 3px 6px 0 rgba(0,0,0,0.2);
+                box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.33);
+                background-repeat: no-repeat;
+                background-position: center;
+                text-align: center;
+                line-height: 44px;
+                img {
+                    margin-top: -7px;
+                    opacity: 0;
+                    transition: all .3s ease;
+                }
+            }
+        }
+
+        &#jeshileeventi + label span {
+            background-color: $jeshile;
+        }
+
+        &#jeshileventiedit + label span {
+            background-color: $jeshile;
+        }
+
+        &#everdheeventi + label span {
+            background-color: $everdhe;
+        }
+
+        &#everdheeventiedit + label span {
+            background-color: $everdhe;
+        }
+
+        &#ekuqeeventi + label span {
+            background-color: $ekuqe;
+        }
+
+        &#ekuqeeventedit + label span {
+            background-color: $ekuqe;
+        }
+
+        &#ezezeeventi + label span {
+            background-color: $ezeze;
+        }
+
+        &#ezezeeventedit + label span {
+            background-color: $ezeze;
+        }
+
+        &:checked + label span img {
+            opacity: 1;
+        }
+    }
+}
+
+.butonmeflamur{
+    font-size: 55px;
+    border-radius: 6px;
+    box-shadow: 0px 0px 10px 5px #d2d2d2;
+  }
+
+//Datatables
+@media only screen and (min-width: 838px){
+    #tabelapertedhena_length {
+        margin-bottom: -65px;
+    }
+    #tabelapertedhena_wrapper .dt-buttons {
+        margin-left: 160px;
+    }
+}

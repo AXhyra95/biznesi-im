@@ -1,0 +1,403 @@
+.buttons-excel {
+    width: 200px !important;
+}
+
+.btn-sm {
+    margin-bottom: 6px !important;
+}
+
+.alert-warning {
+    background-color: #faf4e0 !important;
+    color: grey;
+}
+
+/* Te gjithe butonat i ben Upercase */
+button {
+    text-transform: uppercase;
+}
+
+/* Perdoret ne sidebar */
+.sidebar-style-2 .sidebar-menu>li.active>a{
+    color:#3d4973d9
+}
+/* Percakton te gjithe cards */
+.card{
+    box-shadow:0 0 0 0 rgba(236,235,235,.31);
+}
+/* Statuset e faturave */
+.statusfature1 {
+    background-color: #ff5b57;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+.statusfature2 {
+    background-color: #41c457;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+
+.statusfature3 {
+    background-color: #444434;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+.statusfature4 {
+    background-color: #ffd64e;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+
+/* tipi i statusit, hyrje apo dalje */
+.artikull_dhenie {
+    background-color: darkgreen;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+.artikull_transferim {
+    background-color: rgb(69, 81, 69);
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+.artikull_rikthim {
+    background-color: #ff5b57;
+    border-radius: 3px;
+    color: #fff;
+    padding: 5px;
+}
+/* Logoja e fatures */
+.logo-fature {
+    width: 150px;
+    height: 100px;
+}
+/* Kolona e pare dhe e fundit e tabelave */
+.roundet-colona-pare{
+    border-radius:10px 0 0 0;
+}
+.roundet-colona-fundit{
+    border-radius:0 10px 0 0;
+}
+.tabela-kolona-buttonat{
+    text-align: center;
+}
+/* Kur kerkojme per furnitor ose per klient tek fatura. */
+.kerkimi-users {
+    position: absolute;
+    width: 92%;
+    left: 15px;
+    right: 0px;
+    z-index: 99999999;
+    background: #e9ecef;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.kerkimi-users a {
+    background: #e9ecef;
+}
+
+/* Kur kerkojme per artikull tek shtimi i fatures */
+.kerkimi-artikuj {
+    position: absolute;
+    width: 50%;
+    left: 25px;
+    right: 20px;
+    z-index: 99999999;
+    background: #e9ecef;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+.kerkimi-artikuj a {
+    background: #e9ecef;
+}
+/* Tek fatura, emrat poshte tek nenshkrimet */
+.emrat-fusha1 {
+    margin-left: 40%;
+}
+/* Modifikon inputin qe perdoret per te shfaqur emrat tek fatura per nenshkrimin. */
+.form-control1 {
+    background-color: #fff;
+    border: none;
+    margin-left: 40%;
+    font-weight: bold;
+}
+
+.dataTables_scrollBody {
+    min-height: 120px !important; /* Shto një lartësi minimale */
+}
+/* Koka lart cdo cards */
+.kokatabele {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #3d4973d9;
+}
+/* border per butonat */
+.buton-header-border {
+    border-radius: 5px !important;
+}
+/* Titulli i cdo modali */
+.titullimodal {
+    text-transform: uppercase;
+    color: #FEFDE1;
+    margin-top: -10px;
+}
+
+/* Shkrim poshte nje imputi per te shfaqur nje alert */
+.switalert {
+    margin-top: 20px;
+    color: #ff5b57;
+}
+/* Titulli larte kur kryejm perditesimet */
+.titullilart {
+    font-weight: bold;
+    color: #3d4973d9;
+}
+.titullilartprup {
+    font-weight: bold;
+    background-color: #fff;
+    color: #ee981a;
+}
+
+.titullilartpr {
+    font-weight: bold;
+    background-color: #e8f0fe;
+    color: #3d4973d9;
+    text-transform: uppercase;
+}
+/* Seksioni i klasave per fotot e profilet dhe pjesen e kardsit ne tersi */
+.profile-header {
+    position: relative;
+    overflow: hidden
+}
+.profile-header .profile-header-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+.fotocover {
+    width: 100%;
+}
+.profile-header .profile-header-content {
+    color: #fff;
+    padding: 25px
+}
+.profile-header .profile-header-content,
+.profile-header .profile-header-tab {
+    position: relative
+}
+.profile-header-img {
+    float: left;
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+    margin: 0 0 -20px;
+    padding: 3px;
+    border-radius: 4px;
+    background: #fff
+}
+.profile-header-img img {
+    max-width: 100%
+}
+.profile-header-img+.profile-header-info {
+    margin-left: 140px
+}
+.profile-header-info h4 {
+    font-weight: 500;
+    color: #fff;
+}
+.titujtprf {
+    font-weight: bold;
+    color: #ee981a;
+}
+.nav-itemprf .active {
+    color: #ffa426;
+}
+.nav-itemprf {
+    color: #000;
+}
+/* Kards per raportet tek profili */
+.kardsraporte {
+    background-color: #f3f3f3 !important;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.vleraraportit {
+    font-size: 15px;
+    font-weight: bold;
+}
+.vleraraportitpg {
+    font-size: 15px;
+    color: #41c457;
+    font-weight: bold;
+}
+.vleraraportitppg {
+    font-size: 15px;
+    color: #ff5b57;
+    font-weight: bold;
+}
+/* Tek profili per tabet */
+.profile-content .tab-content,
+.profile-content .tab-pane {
+    background: 0 0
+}
+.tab-content>.tab-pane {
+    line-height: 20px !important;
+}
+/* Per tabelen e llogarive bankare tek fatura */
+.table.table-md td {
+    padding: 11px 0px 0px 9px !important;
+}
+/* Per pjesen e fundit ku vendosen  */
+.marresdhenes {
+    padding: 30px;
+}
+.butoniprint {
+    margin-right: 5px;
+}
+/* Cards larte ne dashboard */
+.korrier-dash-card{
+    background:#3d4973d9;
+    color:#fff
+}
+/* Perdoret per profilin e adminit per ngarkimin e fotos */
+.avatar-upload{
+    position:relative;
+    max-width:192px;
+    margin:0 auto
+}
+.avatar-upload .avatar-edit{
+    position:absolute;
+    right:12px;
+    z-index:1;
+    top:10px
+}
+.avatar-upload .avatar-edit input{
+    display:none
+}
+.avatar-upload .avatar-edit input+label{
+    display:inline-block;
+    width:34px;
+    height:34px;
+    margin-bottom:0;
+    border-radius:100%;
+    background:#fff;
+    border:1px solid transparent;
+    box-shadow:0 2px 4px 0 rgba(0,0,0,.12);
+    cursor:pointer;
+    font-weight:400;
+    transition:all .2s ease-in-out
+}
+.avatar-upload .avatar-edit input+label:hover{
+    background:#f1f1f1;
+    border-color:#d6d6d6;
+}
+.avatar-upload .avatar-preview{
+    height:192px;
+    position:relative;
+    border-radius:100%;
+    border:6px solid #f8f8f8;
+    box-shadow:0 2px 4px 0 rgba(0,0,0,.1)
+}
+.avatar-upload .avatar-preview>div{
+    width:100%;
+    height:100%;
+    border-radius:100%;
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:50%
+}
+/* Kut heqim sasi tek artikujt */
+.strongamount {
+    color: rgb(245, 56, 56);
+    font-size: 10px;
+}
+/* Seksioni i margin me vlera negative */
+.ml02 {
+    margin-left: -20px;
+}
+.mt05 {
+    margin-top: -50px;
+}
+.class-pointer {
+    cursor: pointer;
+}
+.bold-text {
+    font-weight: 700;
+}
+
+/* Per te vendosur ikone pastrimi brenda inputeve */
+.form-group.position-relative input {
+    padding-right: 32px;
+}
+.form-clear {
+    align-items: center;
+    background: #cecece;
+    border-radius: 50%;
+    bottom: 8px;
+    color: rgba(0, 0, 0, .54);
+    cursor: pointer;
+    display: flex;
+    height: 24px;
+    justify-content: center;
+    position: absolute;
+    right: 0;
+    margin-right: 10px;
+    width: 24px;
+    z-index: 10;
+}
+.form-text+.form-clear {
+    bottom: calc(1rem + 18px);
+}
+.form-clear .fa-times {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Krijon alertin te ngjyrosur anash */
+.bd-callout {
+    padding: 1.25rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid #eee;
+    border-left-width: .25rem;
+    border-radius: .25rem
+}
+
+.bd-callout-info {
+    padding: 1.25rem;
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+    border: 1px solid #eee;
+    border-left-width: .25rem;
+    border-radius: .25rem
+}
+
+/* Formaton inputin te tipit date */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    background: transparent;
+    bottom: 0;
+    color: transparent;
+    cursor: pointer;
+    height: auto;
+    left: 0;
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: auto;
+}
+
+/* .daterangepicker {
+    background-color: #e9e9e9 !important;
+} */
